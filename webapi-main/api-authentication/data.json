@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$binary": {
+      "base64": "fD7Vgn9uTBOPRZXFhy7c2w==",
+      "subType": "04"
+    }
+  },
+  "name": "exempledutilisateur",
+  "password": "Exempledemotdepasse!",
+  "_class": "com.imt.demo.model.User"
+}]

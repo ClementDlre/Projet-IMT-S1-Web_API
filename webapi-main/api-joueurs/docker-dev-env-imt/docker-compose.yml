@@ -1,0 +1,46 @@
+networks:
+  private-network:
+    driver: bridge
+
+services:
+  mongo-joueur:
+    image: mongo
+    container_name: mongo-joueur
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=mongoadmin
+      - MONGO_INITDB_ROOT_PASSWORD=password
+    volumes:
+      - mongo-joueur:/data/db
+    restart: on-failure
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mongosh",
+          "--quiet",
+          "127.0.0.1/admin",
+          "--eval",
+          "'quit(db.runCommand({ ping: 1 }).ok ? 0 : 2)'",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - private-network
+
+  api-joueur:
+    build: ../
+    container_name:  api-joueur
+    ports:
+      - "8082:8080"
+    links:
+      - mongo-joueur
+    depends_on:
+      mongo-joueur:
+        condition: service_healthy
+    networks:
+      - private-network
+
+volumes:
+  mongo-joueur:

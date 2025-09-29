@@ -1,0 +1,692 @@
+[
+  {
+    "id": 1,
+    "name": "Larry le Malicieux [C]",
+    "element": "grass",
+    "hp": 900,
+    "atk": 150,
+    "def": 120,
+    "vit": 70,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://gcdn.thunderstore.io/live/repository/icons/Clowns-LarryLeBracken-1.0.1.png.256x256_q95.png"
+  },
+  {
+    "id": 2,
+    "name": "L'elEEEEctriCIEN [C]",
+    "element": "grass",
+    "hp": 900,
+    "atk": 130,
+    "def": 150,
+    "vit": 90,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 0,
+        "lvlMax": 6,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 40
+        },
+        "cooldown": 3,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 250,
+        "ratio": {
+          "stat": "atk",
+          "percent": 50
+        },
+        "cooldown": 5,
+        "lvlMax": 7,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPvxvoi8IIeLj0bMty7jRyT6JHIRSgpQGxomzOgf_yUN2XCWHDvYz-a1roy8hhwuzlOhI&usqp=CAU"
+  },
+  {
+    "id": 3,
+    "name": "Oupi-Goupi [C]",
+    "element": "grass",
+    "hp": 1000,
+    "atk": 160,
+    "def": 140,
+    "vit": 85,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 35
+        },
+        "cooldown": 0,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 350,
+        "ratio": {
+          "stat": "atk",
+          "percent": 45
+        },
+        "cooldown": 4,
+        "lvlMax": 8,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 500,
+        "ratio": {
+          "stat": "atk",
+          "percent": 55
+        },
+        "cooldown": 6,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6VW_35VhrBwwBTVAWI8wqkRxU78YKQDls5A&s"
+  },
+  {
+    "id": 4,
+    "name": "Le Lobotomisateur [C]",
+    "element": "fire",
+    "hp": 850,
+    "atk": 180,
+    "def": 100,
+    "vit": 80,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 120,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 160,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 35
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://pbs.twimg.com/media/Giu_7XqXAAAkrIq.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Le savais-tu ? [C]",
+    "element": "fire",
+    "hp": 1100,
+    "atk": 105,
+    "def": 170,
+    "vit": 95,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 28
+        },
+        "cooldown": 0,
+        "lvlMax": 6,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 250,
+        "ratio": {
+          "stat": "atk",
+          "percent": 35
+        },
+        "cooldown": 3,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 400,
+        "ratio": {
+          "stat": "atk",
+          "percent": 45
+        },
+        "cooldown": 6,
+        "lvlMax": 7,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiRDWPdUssDW_1D5V15y6S1uYPXlHZ_rqkQw&s"
+  },
+  {
+    "id": 6,
+    "name": "Chien Daredevil [C]",
+    "element": "fire",
+    "hp": 700,
+    "atk": 120,
+    "def": 120,
+    "vit": 100,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 250,
+        "ratio": {
+          "stat": "atk",
+          "percent": 40
+        },
+        "cooldown": 0,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 400,
+        "ratio": {
+          "stat": "atk",
+          "percent": 50
+        },
+        "cooldown": 3,
+        "lvlMax": 8,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 600,
+        "ratio": {
+          "stat": "atk",
+          "percent": 60
+        },
+        "cooldown": 6,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://external-preview.redd.it/2wEONPtpQbRAePiEa_tAusui5l7lcTAvOwf-lkvtbh4.gif?width=640&crop=smart&format=png8&s=f1c99052d4f5024028b0cb593f95f7d5e612745e"
+  },
+  {
+    "id": 7,
+    "name": "Le magichat [C]",
+    "element": "water",
+    "hp": 600,
+    "atk": 185,
+    "def": 120,
+    "vit": 75,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 80,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 120,
+        "ratio": {
+          "stat": "téléportation de saucisse",
+          "percent": 30
+        },
+        "cooldown": 2,
+        "lvlMax": 6,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 180,
+        "ratio": {
+          "stat": "atk",
+          "percent": 40
+        },
+        "cooldown": 5,
+        "lvlMax": 7,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.1,
+    "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7JNLqbVC1VkUWbNWlD6qGjR-QgEK0qXvrlx2dR9aOvMpht725"
+  },
+  {
+    "id": 8,
+    "name": "OUI JE LE SAVAIS-TU [R]",
+    "element": "water",
+    "hp": 1400,
+    "atk": 150,
+    "def": 180,
+    "vit": 85,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 120,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 0,
+        "currentLvl": 1,
+        "lvlMax": 6
+      },
+      {
+        "num": 2,
+        "dmg": 180,
+        "ratio": {
+          "stat": "atk",
+          "percent": 35
+        },
+        "cooldown": 3,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 240,
+        "ratio": {
+          "stat": "atk",
+          "percent": 45
+        },
+        "cooldown": 5,
+        "lvlMax": 8,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.05,
+    "image": "https://preview.redd.it/j42s3jmoqrd51.jpg?width=640&crop=smart&auto=webp&s=2ef003f179fa014aee4b63037964c1eacf050905"
+  },
+  {
+    "id": 9,
+    "name": "Pakichu [R]",
+    "element": "water",
+    "hp": 1600,
+    "atk": 190,
+    "def": 170,
+    "vit": 90,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 180,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 0,
+        "lvlMax": 6,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 280,
+        "ratio": {
+          "stat": "atk",
+          "percent": 45
+        },
+        "cooldown": 3,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 400,
+        "ratio": {
+          "stat": "atk",
+          "percent": 55
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.05,
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6dbdd77e-a3e2-4bdc-a7bc-887823514b3a-profile_image-300x300.png"
+  },
+  {
+    "id": 10,
+    "name": "L'Homme Génial [R]",
+    "element": "grass",
+    "hp": 1350,
+    "atk": 160,
+    "def": 190,
+    "vit": 85,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.05,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMxY0J8lhxV6MCQbGxvNKORHVFLm9B31d8ag&s"
+  },
+  {
+    "id": 11,
+    "name": "Le Mastermind [R]",
+    "element": "grass",
+    "hp": 1600,
+    "atk": 165,
+    "def": 130,
+    "vit": 110,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.05,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSne2Fhj7ILzpW1c_7p5MIq_fQN0auAaoHayw&s"
+  },
+  {
+    "id": 12,
+    "name": "Le Fécondeur D'Hommes [R]",
+    "element": "grass",
+    "hp": 1550,
+    "atk": 190,
+    "def": 110,
+    "vit": 80,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "Viens là, viens là",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.05,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9wKlByMUjC9wmunRtR-uowEIy6opgHldGVA&s"
+  },
+  {
+    "id": 13,
+    "name": "La Créature [SR]",
+    "element": "water",
+    "hp": 2000,
+    "atk": 200,
+    "def": 170,
+    "vit": 100,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.0167,
+    "image": "https://www.jetpunk.com/img/user-img/39/3972e3e60b-450.webp"
+  },
+  {
+    "id": 14,
+    "name": "L'Homme au Couteau [SR]",
+    "element": "water",
+    "hp": 2200,
+    "atk": 220,
+    "def": 135,
+    "vit": 120,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.0167,
+    "image": "https://www.jetpunk.com/img/user-img/fe/fedec9e869-235.webp"
+  },
+  {
+    "id": 15,
+    "name": "John [SR]",
+    "element": "fire",
+    "hp": 2500,
+    "atk": 170,
+    "def": 220,
+    "vit": 120,
+    "skills": [
+      {
+        "num": 1,
+        "dmg": 100,
+        "ratio": {
+          "stat": "atk",
+          "percent": 20
+        },
+        "cooldown": 0,
+        "lvlMax": 5,
+        "currentLvl": 1
+      },
+      {
+        "num": 2,
+        "dmg": 150,
+        "ratio": {
+          "stat": "atk",
+          "percent": 25
+        },
+        "cooldown": 2,
+        "lvlMax": 7,
+        "currentLvl": 1
+      },
+      {
+        "num": 3,
+        "dmg": 200,
+        "ratio": {
+          "stat": "atk",
+          "percent": 30
+        },
+        "cooldown": 5,
+        "lvlMax": 6,
+        "currentLvl": 1
+      }
+    ],
+    "lootRate": 0.0167,
+    "image": "https://www.jetpunk.com/img/user-img/84/84b9ec7706-235.webp"
+  }
+]

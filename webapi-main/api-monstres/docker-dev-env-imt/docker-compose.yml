@@ -1,0 +1,61 @@
+networks:
+  private-network:
+    driver: bridge
+
+services:
+  mongo-monster:
+    image: mongo
+    container_name: mongo-monster
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=mongoadmin
+      - MONGO_INITDB_ROOT_PASSWORD=password
+    volumes:
+      - mongo-monster:/data/db
+      - ../data.json:/data/data.json
+    restart: on-failure
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mongosh",
+          "--quiet",
+          "127.0.0.1/admin",
+          "--eval",
+          "'quit(db.runCommand({ ping: 1 }).ok ? 0 : 2)'"
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - private-network
+
+  mongo-importer-monster:
+    image: mongo
+    container_name: mongo-importer-monster
+    depends_on:
+      mongo-monster:
+        condition: service_healthy
+    volumes:
+      - ../data.json:/data/data.json
+      - ../import_data.sh:/data/import_data.sh
+    command: [ "/bin/sh", "-c", "sleep 10 && sh /data/import_data.sh" ]
+    restart: "no"
+    networks:
+      - private-network
+
+  api-monster:
+    build: ../
+    container_name: api-monster
+    ports:
+      - "8083:8080"
+    depends_on:
+      mongo-monster:
+        condition: service_healthy
+      mongo-importer-monster:
+        condition: service_completed_successfully
+    networks:
+      - private-network
+
+volumes:
+  mongo-monster:

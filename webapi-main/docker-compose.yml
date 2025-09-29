@@ -1,0 +1,9 @@
+version: '3.8'
+
+# Include inner docker-compose files
+include:
+  - api-authentication/docker-dev-env-imt/docker-compose.yml
+  - api-invocations/docker-dev-env-imt/docker-compose.yml
+  - api-joueurs/docker-dev-env-imt/docker-compose.yml
+  - api-monstres/docker-dev-env-imt/docker-compose.yml
+  - webclient/docker-compose.yml
